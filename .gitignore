@@ -13,7 +13,7 @@ dist-ssr
 *.local
 
 # Photo copy in project root (only public/d1.jpg is used)
-d1.jpg
+/d1.jpg
 
 # Editor directories and files
 .vscode/*
